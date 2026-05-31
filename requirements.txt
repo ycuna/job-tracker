@@ -1,0 +1,8 @@
+groq
+requests
+feedparser
+python-telegram-bot
+gspread
+oauth2client
+python-dotenv
+apscheduler
